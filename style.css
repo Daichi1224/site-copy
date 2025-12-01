@@ -1,0 +1,270 @@
+.img {
+    max-width: 100%;
+    height: auto;  
+}
+
+.img-adjust {
+  width: 180px; 
+  height: auto;
+  position:fixed;
+  z-index: 4;
+  top: 20px;
+  left: 30px;
+}
+
+.img-adjust:hover {
+  width: 180px; 
+  height: auto;
+  position:fixed;
+  z-index: 4;
+  top: 20px;
+  left: 30px;
+  background-color: #efededa8;
+}
+
+.counsering {
+  width: 150;
+  height: auto;  
+  position:fixed;
+  z-index: 3;
+  top: 10px;
+  right:30px;  
+  background-color: #F79214; 
+  color:white; 
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px; 
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.counsering:hover {
+  width: 150;
+  height: auto;  
+  position:fixed;
+  z-index: 3;
+  top: 10px;
+  right:30px;  
+  background-color: #f5c283; 
+  color:white; 
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px; 
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.square{
+  background-color: white;
+  width: 1920px;
+  height:   75px;
+  position: fixed;
+  z-index: 1;
+  top:0px;
+  left:0px
+}
+
+.parent {
+  text-align: center;
+  position:fixed;
+  z-index: 2;
+  top: 10px;
+  right:210px;
+  display: flex;
+  justify-content: center; 
+  gap: 20px; 
+}
+
+.child1 {
+  font-size: 10px;
+  order: 1;
+}
+
+.child2 {
+  font-size: 10px;  
+  order: 2;
+}
+
+.child3 {
+  font-size: 10px;  
+  order: 3;
+}
+.child4 {
+  font-size: 10px;  
+  order: 4;
+}
+
+.child5 {
+  font-size: 10px;
+  order: 5;
+}
+
+.bold-text {
+  font-weight: bold; 
+}
+
+.triangle1 {
+    width: 0;
+    height: 0;
+    border-bottom: 250px solid #F79214 ;     
+    border-left: 250px solid transparent; 
+    border-right: 250px solid transparent; 
+    transform: rotate(-45deg);
+    position: fixed; 
+    top: 38px; 
+    left: -165px; 
+}
+
+.triangle2 {
+    width: 0;
+    height: 0;
+    border-bottom: 250px solid #F79214;     
+    border-left: 250px solid transparent; 
+    border-right: 250px solid transparent; 
+    transform: rotate(135deg);
+    position: fixed; 
+    top: 600px; 
+    right: -165px; 
+}
+
+.men-study{
+    height: auto;
+    width: 750px;
+    position: fixed;
+    top: 50px;
+    right:0px;
+
+}
+
+.word1{
+  position: fixed;
+  top: 300px;
+  left: 200px;
+  font-size: 42px;
+  font-weight: bold;
+  z-index: 10px;
+}
+
+.circle-button1 {
+  width: 400px;
+  height: auto;  
+  position:fixed;
+  z-index: 1px;
+  top: 350px;
+  left:-150px;  
+  background-color: none; 
+  border: 1px solid;
+  border-color: #F79214;
+  border-radius: 100px;
+  padding: 100px 150px 100px 150px; 
+  transform: rotate(-45deg);
+}
+
+.circle-button2 {
+    position: fixed;
+    top: 175px;
+    left: 625px;
+}
+
+.circle-button3 {
+  width: 400px;
+  height: auto;  
+  position:fixed;
+  z-index: 3;
+  top: 500px;
+  left:200px;  
+  background-color: #F79214; 
+  color:white; 
+  border: none;
+  border-radius: 30px;
+  padding: 20px 30px 20px 30px; 
+  font-size: 14px;
+  font-weight: bold;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+}
+
+.circle-button3:hover {
+  width: 400px;
+  height: auto;  
+  position:fixed;
+  z-index: 3;
+  top: 500px;
+  left:200px;  
+  background-color: #f5c283; 
+  color:white; 
+  border: none;
+  border-radius: 30px;
+  padding: 20px 30px 20px 30px; 
+  font-size: 14px;
+  font-weight: bold;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+}
+
+.word2{
+  position: fixed;
+  top: 575px;
+  left: 200px;
+  font-size: 12px;
+  color:black;
+  z-index: 10;
+}
+
+@media screen and (max-width: 1041px) {
+  .parent{
+    display: none;
+  }
+
+  .counsering{
+    display: none;
+  }
+
+}
+
+@media screen and (max-width: 838px) {
+  .word1{
+    position: fixed; 
+    bottom: 0px; 
+    left: 0px;
+    padding: 10px;
+  }
+    .word2{
+    position: fixed; 
+    bottom: 0px; 
+    left: 0px;
+    padding: 10px;
+  }
+    .circle-button3{
+    width: 400px;
+    height: auto;  
+    position:fixed;
+    z-index: 3;
+    top: 500px;
+    left:10px;  
+    background-color: #F79214; 
+    color:white; 
+    border: none;
+    border-radius: 30px;
+    padding: 20px 30px 20px 30px; 
+    font-size: 14px;
+    font-weight: bold;
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+  }
+
+   .circle-button2 {
+    position: fixed;
+    top: 350px;
+    left: 425px;
+    width: 120px;
+    height: auto;
+  }
+  
+  .circle-button1 {
+    display: none;
+  }
+}
